@@ -142,7 +142,7 @@ public class Nox : MonoBehaviour {
 	}
 
 	private void instrumentMastered(string instrument) {
-		FMODUnity.RuntimeManager.PlayOneShot(Sound.Instance.progressEvent);
+		Sound.Instance.queueShot("progress", Sound.Instance.progressEvent);
 		OnFlashFeedback?.Invoke(3f);
 		playText("instrument" + "_" + instrumentsMastered);
 		targetPillarSize = new Vector3(pillar.transform.localScale.x * 0.5f, pillar.transform.localScale.y, pillar.transform.localScale.z * 0.5f);
@@ -257,7 +257,7 @@ public class Nox : MonoBehaviour {
 		float opacity = 1f;
 		storyTextCanvas.GetComponent<CanvasGroup>().alpha = opacity;
 		flash.SetFloat("_Alpha", opacity * 2f);
-		Sound.Instance.playOneShotWithParameters(Sound.Instance.dialogEvent, ("DialogNox", 0));
+		Sound.Instance.queueShot("dialog", Sound.Instance.dialogEvent, ("DialogNox", 0));
 
 		while (opacity > 0.01f) {
 			yield return new WaitForSeconds(0.01f);

@@ -213,8 +213,6 @@ public class Sound : MonoBehaviour {
 		if (!queue.Exists(x => x.name == name)) queue.Add(new Shot(name, fmodEvent, parameters));
 	}
 
-	
-
 	private void playQueue() {
 		foreach (Shot shot in queue) {
 			playOneShotWithParameters(shot.fmodEvent, shot.parameters);
@@ -222,7 +220,7 @@ public class Sound : MonoBehaviour {
 		queue = new List<Shot>();
 	}
 
-	public void playOneShotWithParameters(EventReference fmodEvent, params(string name, float value)[] parameters) {
+	private void playOneShotWithParameters(EventReference fmodEvent, params(string name, float value)[] parameters) {
 		EventInstance instance = RuntimeManager.CreateInstance(fmodEvent);
 
 		foreach(var (name, value) in parameters) {

@@ -36,14 +36,14 @@ public class MainMenu : MonoBehaviour {
 	public void startGame() {
 		primedStart = true;
 		primedQuit = false;
-		FMODUnity.RuntimeManager.PlayOneShot(Sound.Instance.progressEvent);
+		Sound.Instance.queueShot("progress", Sound.Instance.progressEvent);
 		directorPlay(menuEndTimeline);
 	}
 
 	public void endGame() {
 		primedStart = false;
 		primedQuit = true;
-		FMODUnity.RuntimeManager.PlayOneShot(Sound.Instance.progressEvent);
+		Sound.Instance.queueShot("progress", Sound.Instance.progressEvent);
 		directorPlay(menuEndTimeline);
 	}
 
