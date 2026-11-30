@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{da60fa33-902f-41ac-a8e9-4fb3576501bf}">
+		<property name="assetPath">
+			<value>Player/Movement/Sprint/Cm/Player_Movement_Sprint_Cm_02-bounce-2.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>200</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{61a0857d-0ee7-4887-96f1-eb3893ea5d9c}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{22ee6235-c171-4160-ab31-16164a0ca8a2}">
+		<property name="name">
+			<value>HiPass</value>
+		</property>
+		<relationship name="folder">
+			<destination>{116e8ecf-1732-4070-895a-8c1f85143249}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{63263fd9-9f52-4494-b308-db14ad20ea8c}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{63263fd9-9f52-4494-b308-db14ad20ea8c}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

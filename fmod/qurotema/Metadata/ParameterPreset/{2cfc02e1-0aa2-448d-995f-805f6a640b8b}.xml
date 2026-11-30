@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{2cfc02e1-0aa2-448d-995f-805f6a640b8b}">
+		<property name="name">
+			<value>SprintX</value>
+		</property>
+		<relationship name="folder">
+			<destination>{65e89cc6-df9a-4412-8de9-6b3641ea6d2b}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{c27d4d13-cf7d-44fa-bafe-47ae7ca14915}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{c27d4d13-cf7d-44fa-bafe-47ae7ca14915}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{934d29a0-f2fd-43c9-9fe6-605d0f4aeef3}">
+		<property name="name">
+			<value>FlyZ</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6158855a-4703-4325-b6b8-10fecca76854}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{f271dc4b-89b3-46d1-9894-8c268243cf9e}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{f271dc4b-89b3-46d1-9894-8c268243cf9e}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

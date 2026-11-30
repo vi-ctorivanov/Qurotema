@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{b30ffff1-061a-4def-8d35-a681bc89877c}">
+		<property name="name">
+			<value>SoundOn</value>
+		</property>
+		<relationship name="folder">
+			<destination>{116e8ecf-1732-4070-895a-8c1f85143249}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{99cfa9cd-848b-4e7d-9177-fd1fb3d9e29d}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{99cfa9cd-848b-4e7d-9177-fd1fb3d9e29d}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{2504fbeb-bb62-4bfb-a32b-c254cdc6b489}">
+		<property name="name">
+			<value>TeleportDistance</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6158855a-4703-4325-b6b8-10fecca76854}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3162ced4-17ac-456d-8164-72e6a89b5834}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3162ced4-17ac-456d-8164-72e6a89b5834}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{6e681d8c-3356-4ba8-87d1-ead10e7f8564}">
+		<property name="name">
+			<value>SunDragY</value>
+		</property>
+		<relationship name="folder">
+			<destination>{48c51d21-7a6a-405a-b3fc-f349a0ab095a}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{35968797-290e-4e9a-9872-161bb4a2c656}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{35968797-290e-4e9a-9872-161bb4a2c656}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

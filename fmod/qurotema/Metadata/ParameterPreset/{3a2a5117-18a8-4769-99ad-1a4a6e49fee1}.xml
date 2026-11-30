@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{3a2a5117-18a8-4769-99ad-1a4a6e49fee1}">
+		<property name="name">
+			<value>ControlCursor</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6158855a-4703-4325-b6b8-10fecca76854}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{e0d284f5-f9a9-419c-b906-bfc04d2c27b7}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{e0d284f5-f9a9-419c-b906-bfc04d2c27b7}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

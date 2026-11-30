@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{65a63b82-3e85-4015-9d50-121c752b2768}">
+		<property name="name">
+			<value>RingResonance</value>
+		</property>
+		<relationship name="folder">
+			<destination>{d09f63cc-6437-4484-b67b-caede9257756}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{bf298268-1590-4d57-88fa-7e00943acd0f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{bf298268-1590-4d57-88fa-7e00943acd0f}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{11a626da-2740-4a15-a90d-2913bb324e6a}">
+		<property name="name">
+			<value>SunAngle</value>
+		</property>
+		<relationship name="folder">
+			<destination>{48c51d21-7a6a-405a-b3fc-f349a0ab095a}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{0e03d2a2-e1ff-40fc-a4f9-520157e93a9b}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{0e03d2a2-e1ff-40fc-a4f9-520157e93a9b}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

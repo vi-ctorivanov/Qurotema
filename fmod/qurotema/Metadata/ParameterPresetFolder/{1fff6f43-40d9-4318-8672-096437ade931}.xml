@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPresetFolder" id="{1fff6f43-40d9-4318-8672-096437ade931}">
+		<property name="name">
+			<value>Monolith</value>
+		</property>
+		<relationship name="folder">
+			<destination>{4abaf243-496e-400c-9505-33fac4807deb}</destination>
+		</relationship>
+	</object>
+</objects>

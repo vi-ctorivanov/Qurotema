@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPresetFolder" id="{d09f63cc-6437-4484-b67b-caede9257756}">
+		<property name="name">
+			<value>Ring</value>
+		</property>
+		<relationship name="folder">
+			<destination>{4abaf243-496e-400c-9505-33fac4807deb}</destination>
+		</relationship>
+	</object>
+</objects>

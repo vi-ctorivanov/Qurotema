@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{3a6195cd-7c51-46c7-b0cc-ce8ae9080f63}">
+		<property name="name">
+			<value>Distortion</value>
+		</property>
+		<relationship name="folder">
+			<destination>{116e8ecf-1732-4070-895a-8c1f85143249}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{58fe0218-8fab-42e3-95e3-5ec8c89a7e64}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{58fe0218-8fab-42e3-95e3-5ec8c89a7e64}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

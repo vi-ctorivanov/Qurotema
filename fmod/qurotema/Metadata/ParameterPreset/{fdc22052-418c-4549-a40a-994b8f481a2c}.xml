@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{fdc22052-418c-4549-a40a-994b8f481a2c}">
+		<property name="name">
+			<value>FlyHeight</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6158855a-4703-4325-b6b8-10fecca76854}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{7ddd1cd1-5b7b-42cc-b69d-8850eebd2dcc}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{7ddd1cd1-5b7b-42cc-b69d-8850eebd2dcc}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

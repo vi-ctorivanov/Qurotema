@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{36951bb8-3a30-490d-82a2-a94a391b7206}">
+		<property name="name">
+			<value>SunDragVelocity</value>
+		</property>
+		<relationship name="folder">
+			<destination>{48c51d21-7a6a-405a-b3fc-f349a0ab095a}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{4c385695-ed83-4de1-8eb1-355e6a41f0ab}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{4c385695-ed83-4de1-8eb1-355e6a41f0ab}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

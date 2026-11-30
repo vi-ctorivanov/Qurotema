@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{38f0aeb4-0062-4d35-83b6-efbcdfe6afe8}">
+		<property name="name">
+			<value>MonolithResonance</value>
+		</property>
+		<relationship name="folder">
+			<destination>{1fff6f43-40d9-4318-8672-096437ade931}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{a9e18508-daa5-4983-893c-827a49fe8df9}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{a9e18508-daa5-4983-893c-827a49fe8df9}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

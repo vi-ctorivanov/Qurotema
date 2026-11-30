@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{a7bd049b-1a31-49c3-b279-494f94d4b514}">
+		<property name="name">
+			<value>FlyDistance</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6158855a-4703-4325-b6b8-10fecca76854}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{39341fcf-48ab-473b-b0da-65dc4e27d29c}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{39341fcf-48ab-473b-b0da-65dc4e27d29c}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{67f5c3a4-9d4e-45bd-b5a1-84b7922ea32d}">
+		<property name="name">
+			<value>MonolithNote</value>
+		</property>
+		<relationship name="folder">
+			<destination>{1fff6f43-40d9-4318-8672-096437ade931}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{7f33605f-beca-45bc-93c5-1164e9428468}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{7f33605f-beca-45bc-93c5-1164e9428468}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

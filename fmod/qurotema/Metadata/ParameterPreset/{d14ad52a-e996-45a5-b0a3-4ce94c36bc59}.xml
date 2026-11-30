@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{d14ad52a-e996-45a5-b0a3-4ce94c36bc59}">
+		<property name="name">
+			<value>SprintZ</value>
+		</property>
+		<relationship name="folder">
+			<destination>{65e89cc6-df9a-4412-8de9-6b3641ea6d2b}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{6b17eb4d-4a6c-4420-81bf-568410eaeb95}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{6b17eb4d-4a6c-4420-81bf-568410eaeb95}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

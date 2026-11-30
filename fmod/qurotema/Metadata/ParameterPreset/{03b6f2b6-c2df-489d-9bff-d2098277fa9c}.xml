@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{03b6f2b6-c2df-489d-9bff-d2098277fa9c}">
+		<property name="name">
+			<value>DialogNox</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e3f5789d-89d4-4383-8023-88203343e6e6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{17735568-5937-4880-8ce7-7857dbb6040f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{17735568-5937-4880-8ce7-7857dbb6040f}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
